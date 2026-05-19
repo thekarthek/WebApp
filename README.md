@@ -65,8 +65,8 @@ Tests automatically start the development server if it's not already running.
 ## Get started with Docker
 
 ```bash
-git clone https://github.com/nilsnolde/valhalla-app.git
-cd valhalla-app
+git clone https://github.com/nilsnolde/thekarthek-app.git
+cd thekarthek-app
 docker compose up --build
 ```
 
@@ -78,4 +78,5 @@ Edit `.env` to manage
 - Valhalla API server
 - Tile server
 - Map start location
+"# WebApp" 
 "# WebApp" 
